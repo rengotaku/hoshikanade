@@ -11,7 +11,7 @@
 2. **worktree を切る** — `create-worktree`（`wt tree add --issue <URL>`）。main で直接作業しない
 3. **実装＋検証** — `make typecheck` / `make build` / `make smoke` を通す
 4. **PR 作成** — `gh pr create`（本文に `Closes #<issue>`）
-5. **merge** — `gh pr merge <n> --merge` で main へ反映
+5. **merge** — `gh pr merge <n> --squash` で main へ反映（リポジトリの設定で squash だけを許可している）
 6. **後始末** — リモートブランチ削除・worktree 撤去・ローカル main を ff 更新
 
 > 「作れ」と言われたら 1〜6 まで。途中で止めない。
